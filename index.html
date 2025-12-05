@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Une déclaration d'amour romantique pour Bey - Un petit rayon de douceur dans les jours difficiles" />
+  <meta name="keywords" content="amour, déclaration, romantique, Bey, douceur, lumière" />
+  <meta name="author" content="Nikk" />
+  <meta property="og:title" content="Pour Bey — Un petit rayon de douceur" />
+  <meta property="og:description" content="Une déclaration d'amour romantique pour Bey" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://i.imgur.com/placeholder.jpg" />
+  <meta name="theme-color" content="#daa520" />
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💛</text></svg>" />
+  <title>Mon essentiel — Celle qui ilumine mon monde</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body class="theme-beige">
+  <audio id="bg-music" src="musique/love.mp3" preload="auto" loop></audio>
+  <div id="music-toggle" aria-label="Activer / désactiver la musique">🎵</div>
+
+  <div id="loading" class="loading">
+    <div class="spinner"></div>
+    <p>Chargement...</p>
+  </div>
+  <main class="container">
+    <header class="top">
+      <h1 class="logo">Mi Nejma<span class="heart"></span></h1>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1 id="headline">Même dans les jours difficiles, tu restes ma lumière</h1>
+        <p class="subtitle">Une petite page pour te rappeler que tu n'es jamais seule</p>
+
+        <div class="actions">
+          <button id="loveBtn" class="btn primary" aria-label="Je t'aime">Je t'aime ❤️</button>
+          <button id="readBtn" class="btn outline" aria-label="Lire ma déclaration">Lire ma déclaration</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="declaration" class="declaration hidden" aria-hidden="true">
+      <div class="declaration-card">
+        <div class="card-decoration top">💫</div>
+        <h2>💛 Déclaration pour Bey</h2>
+
+        <div class="declaration-content">
+          <div class="poem-intro">
+            <p class="poem-line"><em>À ma petite étoile dans la nuit,</em></p>
+            <p class="poem-line"><em>Celle qui illumine mes jours sombres...</em></p>
+          </div>
+
+          <p><strong>Bey, mon amour</strong></p>
+
+          <p>Je ne sais pas exactement ce que tu ressens en ce moment, mais je sens que ton cœur est un peu lourd… Et ça me touche profondément, parce que je n'aime pas te sentir ainsi.</p>
+
+          <p>Je veux que tu te rappelles une chose essentielle : <strong>tu n'es pas seule..</strong> Jamais. Même dans les moments où tout paraît flou, où tu ne comprends pas toi-même ce qui te pèse, moi je suis là — pas juste en paroles, mais en présence, en intention, en amour inconditionnel.</p>
+
+          <div class="poem-section">
+            <p class="poem-line">Tu es la personne qui apporte de la lumière dans ma vie,</p>
+            <p class="poem-line">Celle qui me donne de la force même sans parler,</p>
+            <p class="poem-line">Celle que je veux protéger, soutenir, aimer…</p>
+            <p class="poem-line">Dans les jours faciles, mais encore plus dans ceux qui le sont moins.</p>
+          </div>
+
+          <p>Si ton cœur se serre, laisse-moi être ton souffle  
+          Si ton esprit se perd, laisse-moi être un repère  
+          Si tu te sens fragile, appuie-toi sur moi  
+          <strong>Je veux être ton endroit sûr Bey</strong></p>
+
+          <p>Je ne cherche pas à tout comprendre, je veux juste être là  comme une douceur, un calme, une présence qui t'apaise. Parce que tu comptes pour moi plus que tu ne l'imagines.</p>
+
+          <div class="poem-conclusion">
+            <p class="poem-line"><em>Alors prends ton temps, respire</em></p>
+            <p class="poem-line"><em>Et sache que, quoi qu'il arrive</em></p>
+            <p class="poem-line"><strong><em>Je t'aime à l'infini...</em></strong></p>
+            <p class="poem-line"><em>Vraiment, Fort, Simplement, Entièrement et j'y peux absolument rien...</em></p>
+          </div>
+        </div>
+
+        <div class="signature-section">
+          <div class="signature-decoration">✨</div>
+          <p class="signature">Avec tout mon amour,<br><em>Nikk</em></p>
+          <div class="signature-decoration">✨</div>
+        </div>
+
+        <div class="declaration-actions">
+          <button id="closeDecl" class="btn outline">
+            <span class="btn-icon">💔</span>
+            Fermer avec douceur
+          </button>
+        </div>
+        <div class="card-decoration bottom">🌹</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Site créé avec ❤ par Nikk — Pour Bey</small>
+    </footer>
+  </main>
+
+  <div id="surprise" class="surprise hidden" role="status" aria-live="polite">
+    <div class="surprise-card">
+      <h3>Je t'aime de tout mon coeur et de tout mon être Bey</h3>
+      <p>Je serais toujours là pour toi ma petite étoile 🌸</p>
+      <button id="closeSurprise" class="btn outline">Fermer</button>
+    </div>
+  </div>
+
+  <div id="heartParticles"></div>
+  <script src="hearts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
